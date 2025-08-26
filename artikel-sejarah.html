@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festival Nusantara - Sejarah Festival Semarang</title>
+    <style>
+        /* Copy semua CSS dari halaman sebelumnya biar konsisten */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+            color: #2c3e50;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 0 25px rgba(0, 0, 0, 0.15);
+            border-radius: 15px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background: linear-gradient(45deg, #42a5f5, #5c6bc0);
+            border-radius: 15px;
+            margin-bottom: 40px;
+            color: white;
+        }
+        header h1 {
+            font-size: 3.2em;
+            margin-bottom: 15px;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+        }
+        nav {
+            background: linear-gradient(45deg, #5c6bc0, #42a5f5);
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 12px 25px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            background: rgba(255, 255, 255, 0.2);
+        }
+        nav a:hover {
+            background: rgba(255, 255, 255, 0.4);
+            transform: translateY(-3px);
+        }
+        main {
+            padding: 30px 0;
+        }
+        .breadcrumb {
+            background: #e3f2fd;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            font-size: 0.9em;
+        }
+        .breadcrumb a {
+            color: #42a5f5;
+            text-decoration: none;
+        }
+        .article-section {
+            background: linear-gradient(145deg, #ffffff, #f8f9fa);
+            padding: 40px;
+            border-radius: 15px;
+            margin-bottom: 50px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        .article-section h2 {
+            color: #42a5f5;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            border-bottom: 4px solid #5c6bc0;
+            padding-bottom: 15px;
+        }
+        .article-header {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 30px;
+            align-items: center;
+        }
+        .article-header img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 5px solid #5c6bc0;
+        }
+        .article-content {
+            flex: 1;
+        }
+        .highlight-box {
+            background: linear-gradient(45deg, #bbdefb, #e3f2fd);
+            padding: 25px;
+            border-radius: 10px;
+            margin: 25px 0;
+            border-left: 5px solid #42a5f5;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .gallery img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: linear-gradient(45deg, #42a5f5, #5c6bc0);
+            color: white;
+            border-radius: 15px;
+            margin-top: 50px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background: linear-gradient(45deg, #42a5f5, #5c6bc0);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        .quote {
+            font-style: italic;
+            color: #666;
+            border-left: 4px solid #42a5f5;
+            padding-left: 20px;
+            margin: 20px 0;
+        }
+        @media (max-width: 768px) {
+            .article-header {
+                flex-direction: column;
+            }
+            .article-header img {
+                width: 100%;
+            }
+            nav ul {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Artikel Sejarah</h1>
+            <p>Menelusuri Akar dan Perjalanan Festival di Semarang</p>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="artikel.html">Artikel Festival</a></li>
+                <li><a href="artikel-sejarah.html">Artikel Sejarah</a></li>
+                <li><a href="profil.html">Profil Pembuat</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <div class="breadcrumb">
+                <a href="index.html">Beranda</a> > <strong>Artikel Sejarah</strong>
+            </div>
+
+            <article class="article-section">
+                <h2>Sejarah Festival Semarang</h2>
+                <div class="article-header">
+                    <img src="Sejarah-semarang.webp" alt="Sejarah Festival Semarang">
+                    <div class="article-content">
+                        <h3>Akar Tradisi dan Perkembangan</h3>
+                        <p>Sejarah festival di Semarang telah berlangsung selama ratusan tahun, dimulai dari tradisi keagamaan hingga acara budaya yang lebih modern. 
+                        Salah satunya adalah <b>Dugderan Festival</b> yang telah tercatat sejak abad ke-19 sebagai penanda dimulainya bulan Ramadan. 
+                        Dengan ikon Warak Ngendog, festival ini awalnya digagas oleh pemerintah kolonial dan ulama setempat untuk menginformasikan awal puasa secara meriah.</p>
+                    </div>
+                </div>
+
+                <p><b>Festival Kota Lama</b> sendiri baru mulai populer pada dekade 2000-an, ketika kawasan Kota Lama mulai direvitalisasi sebagai pusat heritage. 
+                Tujuannya adalah menghidupkan kembali sejarah kolonial Belanda melalui seni, musik, dan pameran budaya. 
+                Festival ini terus berkembang hingga kini dan menjadi agenda tahunan yang mengundang wisatawan mancanegara.</p>
+
+                <p><b>Semarang Night Carnival</b> relatif baru, pertama kali digelar pada tahun 2011. 
+                Karnaval ini terinspirasi dari event serupa di dunia, menghadirkan parade kostum berlampu yang menggambarkan kreativitas anak muda Semarang. 
+                Dalam waktu singkat, acara ini berhasil menjadi ikon festival modern di Jawa Tengah.</p>
+
+                <p><b>Jateng Fair</b> telah berlangsung sejak tahun 1980-an di kawasan PRPP. 
+                Awalnya berupa pameran pembangunan daerah, namun kini berkembang menjadi kombinasi konser, wahana, hingga bazar UMKM. 
+                Sementara itu, <b>Imlek Festival</b> di Pecinan Semarang mulai rutin digelar pada era reformasi tahun 2000-an, 
+                ketika masyarakat Tionghoa lebih bebas mengekspresikan budaya mereka. Ribuan lampion, barongsai, dan bazar kuliner menjadi ciri khas festival ini.</p>
+
+                <div class="highlight-box">
+                    <p><em>"Sejarah festival di Semarang membuktikan bahwa kota ini mampu merawat warisan budaya lama sekaligus menciptakan inovasi baru dalam perayaan modern."</em></p>
+                </div>
+
+                <p class="quote">"Perjalanan panjang festival di Semarang merefleksikan identitas kota yang plural, toleran, dan dinamis dari masa lalu hingga masa kini."</p>
+
+                <div class="gallery">
+                    <img src="dugderan.jpeg" alt="Dugderan">
+                    <img src="festival kotlam.png" alt="Festival Kota Lama">
+                    <img src="smg night carnival.jpg" alt="Semarang Night Carnival">
+                </div>
+
+                <a href="index.html" class="btn">Kembali ke Beranda</a>
+            </article>
+        </main>
+
+        <footer>
+            <p>© 2024 Festival Nusantara.</p>
+        </footer>
+    </div>
+</body>
+</html>
